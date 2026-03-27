@@ -10,6 +10,12 @@ A lightweight seccomp + Landlock sandbox wrapper for simple binaries.
 cargo build --release
 ```
 
+For a fully static binary (no glibc dependency):
+
+```bash
+cargo build --release --target x86_64-unknown-linux-musl
+```
+
 ## Usage
 
 ```bash
